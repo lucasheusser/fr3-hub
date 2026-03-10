@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FR3 Hub | Portal FastReport</title>
+  <meta name="description" content="Portal de apoio prático para FastReport FR3: dicas, exemplos, erros comuns, biblioteca, templates e consulta rápida." />
+  <meta name="theme-color" content="#071016" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-a" aria-hidden="true"></div>
+  <div class="bg-orb orb-b" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">FR3</span>
+      <span class="brand-text">FastReport Learning Hub</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#categorias">Categorias</a>
+      <a href="#dicas">Dicas</a>
+      <a href="#exemplos">Exemplos</a>
+      <a href="#erros">Erros</a>
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="#templates">Templates</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#trilhas">Trilhas</a>
+      <a href="#colaboracao">Colaboração</a>
+      <a href="#consulta">Consulta</a>
+      <a href="#changelog">Changelog</a>
+      <a href="#analytics">Analytics</a>
+    </nav>
+    <a class="top-action" href="#consulta">Consultar Agora</a>
+  </header>
+
+  <main>
+    <section class="hero panel" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Portal de apoio prático para relatórios</p>
+        <h1>Aprenda e consulte <span>FastReport FR3</span> com mais velocidade</h1>
+        <p>
+          Encontre funcionalidades, exemplos práticos, erros frequentes, templates e boas práticas para construir,
+          ajustar e manter relatórios no dia a dia.
+        </p>
+        <div class="hero-bullets">
+          <div><i class="fa-solid fa-layer-group"></i> Componentes e bandas</div>
+          <div><i class="fa-solid fa-code"></i> Scripts e expressões</div>
+          <div><i class="fa-solid fa-gauge-high"></i> Performance e manutenção</div>
+        </div>
+      </div>
+
+      <div class="hero-tools">
+        <div class="search-box search-with-autocomplete">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="globalSearch" type="search" placeholder="Buscar por: sum, group header, script, memo, highlight..." autocomplete="off" />
+          <div id="searchSuggestions" class="suggestion-box"></div>
+        </div>
+        <div class="search-history" id="searchHistory"></div>
+        <div class="hero-buttons" id="heroCategoryButtons" aria-label="Atalhos por categoria"></div>
+        <div class="stats-grid">
+          <article>
+            <h3 id="statLibrary">0</h3>
+            <p>Itens na biblioteca</p>
+          </article>
+          <article>
+            <h3 id="statTips">0</h3>
+            <p>Dicas objetivas</p>
+          </article>
+          <article>
+            <h3 id="statErrors">0</h3>
+            <p>Erros mapeados</p>
+          </article>
+          <article>
+            <h3 id="statExamples">0</h3>
+            <p>Exemplos práticos</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="callouts-row">
+      <article class="panel highlight-tip" id="calloutImportant">
+        <p class="tag important">Dica importante</p>
+        <h2>Carregando dica...</h2>
+        <p>Aguarde.</p>
+      </article>
+      <article class="panel problem-alert" id="calloutWarning">
+        <p class="tag warning">Isso costuma dar problema</p>
+        <h2>Carregando alerta...</h2>
+        <p>Aguarde.</p>
+      </article>
+    </section>
+
+    <section class="section panel" id="categorias">
+      <div class="section-head">
+        <h2>Categorias do FR3</h2>
+        <p>Navegue pelos principais blocos de conhecimento e abra conteúdo focado por tema.</p>
+      </div>
+      <div class="card-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section panel" id="dicas">
+      <div class="section-head split">
+        <div>
+          <h2>Dicas rápidas</h2>
+          <p>Cards curtos para consulta imediata, com foco em produtividade.</p>
+        </div>
+        <div class="inline-filters" id="tipFilters" aria-label="Filtro de dicas"></div>
+      </div>
+      <div class="card-grid" id="tipsGrid"></div>
+    </section>
+
+    <section class="section panel" id="exemplos">
+      <div class="section-head">
+        <h2>Exemplos práticos</h2>
+        <p>Casos reais com fórmulas, scripts e padrões úteis em relatórios FR3.</p>
+      </div>
+      <div class="card-grid examples-grid" id="exampleGrid"></div>
+    </section>
+
+    <section class="section panel" id="erros">
+      <div class="section-head">
+        <h2>Erros comuns e soluções</h2>
+        <p>Formato FAQ para identificar causa raiz e corrigir com rapidez.</p>
+      </div>
+      <div class="accordion" id="errorAccordion"></div>
+    </section>
+
+    <section class="section panel" id="biblioteca">
+      <div class="section-head split">
+        <div>
+          <h2>Biblioteca de funcionalidades</h2>
+          <p>Lista pesquisável de funções e recursos com exemplo de uso.</p>
+        </div>
+        <div class="search-tools">
+          <label class="search-box compact" for="librarySearch">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input id="librarySearch" type="search" placeholder="Pesquisar na biblioteca..." />
+          </label>
+          <label class="select-wrap" for="libraryCategory">
+            <i class="fa-solid fa-filter"></i>
+            <select id="libraryCategory"></select>
+          </label>
+        </div>
+      </div>
+      <div class="accordion" id="libraryAccordion"></div>
+    </section>
+
+    <section class="section panel" id="templates">
+      <div class="section-head split">
+        <div>
+          <h2>Biblioteca de templates FR3</h2>
+          <p>Baixe modelos reais para adaptar no seu ambiente de relatórios.</p>
+        </div>
+        <label class="select-wrap" for="templateLevelFilter">
+          <i class="fa-solid fa-filter"></i>
+          <select id="templateLevelFilter"></select>
+        </label>
+      </div>
+      <div class="card-grid" id="templateGrid"></div>
+    </section>
+
+    <section class="section panel" id="diagnostico">
+      <div class="section-head">
+        <h2>Assistente de diagnóstico</h2>
+        <p>Selecione o sintoma e contexto para receber hipóteses, erros relacionados e checklist de correção.</p>
+      </div>
+      <div class="quick-controls diag-controls">
+        <label class="select-wrap" for="diagSymptom">
+          <i class="fa-solid fa-stethoscope"></i>
+          <select id="diagSymptom"></select>
+        </label>
+        <label class="select-wrap" for="diagContext">
+          <i class="fa-solid fa-sliders"></i>
+          <select id="diagContext"></select>
+        </label>
+        <button class="icon-btn" id="runDiagnosis" type="button"><i class="fa-solid fa-wand-magic-sparkles"></i> Diagnosticar</button>
+      </div>
+      <div class="card-grid" id="diagnosisResults"></div>
+    </section>
+
+    <section class="section panel" id="trilhas">
+      <div class="section-head split">
+        <div>
+          <h2>Trilhas de aprendizado</h2>
+          <p>Escolha uma trilha, marque progresso e acompanhe sua evolução.</p>
+        </div>
+        <p class="result-counter" id="trackProgressSummary">0% concluído</p>
+      </div>
+      <div class="card-grid" id="trackGrid"></div>
+    </section>
+
+    <section class="section panel" id="consulta">
+      <div class="section-head split">
+        <div>
+          <h2>Consulta rápida</h2>
+          <p>Use busca, filtros por tema e tags para achar rapidamente o que precisa.</p>
+        </div>
+        <div class="search-tools">
+          <button class="icon-btn" type="button" id="shareStateBtn"><i class="fa-solid fa-link"></i> Copiar link da busca</button>
+          <button class="ghost-btn" type="button" id="clearSearchState">Limpar filtros</button>
+        </div>
+      </div>
+      <div class="quick-controls">
+        <label class="search-box" for="quickSearch">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="quickSearch" type="search" placeholder="Procure por tema, termo técnico ou função..." />
+        </label>
+        <label class="select-wrap" for="topicFilter">
+          <i class="fa-solid fa-layer-group"></i>
+          <select id="topicFilter"></select>
+        </label>
+      </div>
+      <div class="tag-list" id="tagFilters"></div>
+      <p class="result-counter" id="searchSummary">0 resultados encontrados</p>
+      <div class="card-grid" id="searchResults"></div>
+    </section>
+
+    <section class="section panel" id="favoritos">
+      <div class="section-head split">
+        <div>
+          <h2>Favoritos e conteúdos em destaque</h2>
+          <p>Marque cards com a estrela para montar sua área de consulta pessoal.</p>
+        </div>
+        <button class="ghost-btn" id="clearFavorites" type="button">Limpar favoritos</button>
+      </div>
+      <div class="card-grid" id="favoritesGrid"></div>
+    </section>
+
+    <section class="section panel" id="glossario">
+      <div class="section-head">
+        <h2>Glossário básico FR3</h2>
+        <p>Termos essenciais para leitura rápida de layout, script e estrutura de relatório.</p>
+      </div>
+      <div class="card-grid" id="glossaryGrid"></div>
+    </section>
+
+    <section class="section panel" id="colaboracao">
+      <div class="section-head">
+        <h2>Área colaborativa</h2>
+        <p>Envie dicas para curadoria e veja contribuições em destaque da comunidade.</p>
+      </div>
+      <div class="collab-layout">
+        <form class="collab-form" id="communityForm">
+          <label>
+            Título da dica
+            <input type="text" id="communityTitle" required maxlength="90" placeholder="Ex: Como evitar total duplicado por grupo" />
+          </label>
+          <label>
+            Categoria
+            <select id="communityCategory" required>
+              <option value="Truque útil">Truque útil</option>
+              <option value="Boa prática">Boa prática</option>
+              <option value="Cuidado">Cuidado</option>
+              <option value="Performance">Performance</option>
+            </select>
+          </label>
+          <label>
+            Descrição
+            <textarea id="communityText" required maxlength="360" placeholder="Explique de forma prática para outros usuários do FR3..."></textarea>
+          </label>
+          <label>
+            Snippet opcional
+            <textarea id="communitySnippet" maxlength="320" placeholder="Ex: [SUM(<qry.\"Valor\">, MasterData1)]"></textarea>
+          </label>
+          <button class="top-action" type="submit">Enviar sugestão</button>
+        </form>
+        <div class="collab-results">
+          <h3>Contribuições em destaque</h3>
+          <div class="card-grid" id="communityFeaturedGrid"></div>
+          <h3>Sugestões enviadas neste navegador</h3>
+          <div class="card-grid" id="communityUserGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" id="changelog">
+      <div class="section-head split">
+        <div>
+          <h2>Changelog</h2>
+          <p>Histórico de evolução do portal para acompanhar novidades e melhorias.</p>
+        </div>
+        <span class="pill" id="currentVersion">Versão --</span>
+      </div>
+      <div class="timeline" id="changelogTimeline"></div>
+    </section>
+
+    <section class="section panel" id="analytics">
+      <div class="section-head">
+        <h2>Painel de analytics local</h2>
+        <p>Métricas de uso salvas no navegador para ajudar a priorizar estudo e melhorias.</p>
+      </div>
+      <div class="card-grid" id="analyticsCards"></div>
+      <div class="tag-list" id="topSearches"></div>
+    </section>
+  </main>
+
+  <footer class="footer panel" id="rodape">
+    <div>
+      <h2>Sobre este portal</h2>
+      <p>
+        Este site foi criado para servir como central de aprendizado e consulta rápida para quem trabalha com FastReport FR3.
+        A estrutura está preparada para receber novos tópicos, exemplos, templates e documentação complementar.
+      </p>
+    </div>
+    <div>
+      <h3>Links úteis</h3>
+      <ul>
+        <li><a href="#biblioteca">Biblioteca de funcionalidades</a></li>
+        <li><a href="#templates">Templates FR3</a></li>
+        <li><a href="#diagnostico">Assistente de diagnóstico</a></li>
+        <li><a href="#consulta">Consulta rápida</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Próximas atualizações</h3>
+      <p>Contribuições da comunidade, novos templates, exemplos por segmento e relatórios prontos para estudo.</p>
+      <p id="offlineStatus" class="meta">Status offline: verificando...</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

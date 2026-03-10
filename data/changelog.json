@@ -1,0 +1,31 @@
+﻿[
+  {
+    "version": "2.0.0",
+    "date": "2026-03-09",
+    "highlights": [
+      "Dados migrados para JSON desacoplado",
+      "Busca avançada com autocomplete, histórico e relevância",
+      "Nova biblioteca de templates FR3 para download",
+      "Assistente de diagnóstico, trilhas e analytics local",
+      "Suporte PWA para uso offline"
+    ]
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-03-08",
+    "highlights": [
+      "Inclusão de favoritos persistidos no navegador",
+      "Melhorias de responsividade mobile",
+      "Aprimoramento dos exemplos práticos"
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-03-07",
+    "highlights": [
+      "Lançamento inicial do portal FR3 Hub",
+      "Seções de categorias, dicas, exemplos, erros e biblioteca",
+      "Consulta rápida por busca e tags"
+    ]
+  }
+]

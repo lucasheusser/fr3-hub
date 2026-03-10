@@ -1,0 +1,218 @@
+﻿[
+  {
+    "id": "lib-1",
+    "name": "SUM",
+    "category": "Funções",
+    "summary": "Soma valores de um campo dentro de uma banda específica.",
+    "usage": "[SUM(<qry.\"Valor\">, MasterData1)]",
+    "details": "Use em GroupFooter para subtotal e em Summary para total geral.",
+    "tags": ["sum", "totalizacao", "masterdata"]
+  },
+  {
+    "id": "lib-2",
+    "name": "COUNT",
+    "category": "Funções",
+    "summary": "Conta quantidade de registros impressos em uma banda.",
+    "usage": "[COUNT(MasterData1)]",
+    "details": "Ideal para indicar volume de itens por grupo.",
+    "tags": ["count", "masterdata", "contador"]
+  },
+  {
+    "id": "lib-3",
+    "name": "IIF",
+    "category": "Funções",
+    "summary": "Retorna um valor para condição verdadeira e outro para falsa.",
+    "usage": "[IIF(<qry.\"Valor\"> > 0, 'OK', 'Pendente')]",
+    "details": "Muito usada para visibilidade condicional e prevenção de divisão por zero.",
+    "tags": ["iif", "condicional", "expressao"]
+  },
+  {
+    "id": "lib-4",
+    "name": "FormatFloat",
+    "category": "Funções",
+    "summary": "Aplica máscara numérica em campos de valor.",
+    "usage": "[FormatFloat('#,##0.00', <qry.\"Total\">)]",
+    "details": "Padronize formato financeiro em todo o relatório.",
+    "tags": ["formatacao", "moeda", "financeiro"]
+  },
+  {
+    "id": "lib-5",
+    "name": "DateToStr",
+    "category": "Funções",
+    "summary": "Converte data para string formatada.",
+    "usage": "[DateToStr(<qry.\"DataEmissao\">)]",
+    "details": "Útil em cabeçalhos e observações de rodapé.",
+    "tags": ["data", "texto", "expressao"]
+  },
+  {
+    "id": "lib-6",
+    "name": "MasterData",
+    "category": "Bandas",
+    "summary": "Banda principal de repetição de registros.",
+    "usage": "MasterData1.DataSet := qryItens",
+    "details": "Tudo que estiver nessa banda repete conforme o dataset.",
+    "tags": ["masterdata", "banda", "dados"]
+  },
+  {
+    "id": "lib-7",
+    "name": "GroupHeader",
+    "category": "Bandas",
+    "summary": "Controla agrupamento por campo-chave.",
+    "usage": "GroupHeader1.Condition := '<qry.\"Cliente\">';",
+    "details": "Use com GroupFooter para subtotal por grupo.",
+    "tags": ["group header", "agrupamento", "subtotal"]
+  },
+  {
+    "id": "lib-8",
+    "name": "GroupFooter",
+    "category": "Bandas",
+    "summary": "Banda de fechamento do grupo, ideal para totais locais.",
+    "usage": "[SUM(<qry.\"Valor\">, MasterData1)]",
+    "details": "Centraliza cálculos de subtotal sem impactar total geral.",
+    "tags": ["group footer", "sum", "subtotal"]
+  },
+  {
+    "id": "lib-9",
+    "name": "Summary",
+    "category": "Bandas",
+    "summary": "Imprime ao final do relatório com totais consolidados.",
+    "usage": "[SUM(<qry.\"Valor\">, MasterData1, 2)]",
+    "details": "Use para fechamento final e assinatura.",
+    "tags": ["summary", "total geral", "fechamento"]
+  },
+  {
+    "id": "lib-10",
+    "name": "MemoView",
+    "category": "Componentes",
+    "summary": "Componente de texto para expressões, rótulos e campos.",
+    "usage": "Memo1.Text := '[<qry.\"Nome\">]';",
+    "details": "É o objeto mais usado do FR3 para texto dinâmico.",
+    "tags": ["memo", "texto", "componente"]
+  },
+  {
+    "id": "lib-11",
+    "name": "PictureView",
+    "category": "Componentes",
+    "summary": "Renderiza imagens fixas ou vindas do dataset.",
+    "usage": "Picture1.DataField := 'LOGO';",
+    "details": "Combine Stretch e Center para manter legibilidade.",
+    "tags": ["imagem", "picture", "componente"]
+  },
+  {
+    "id": "lib-12",
+    "name": "ShapeView",
+    "category": "Componentes",
+    "summary": "Cria caixas, linhas e blocos visuais no layout.",
+    "usage": "Shape1.Shape := skRoundRectangle;",
+    "details": "Bom para separar seções em relatórios extensos.",
+    "tags": ["shape", "linha", "visual"]
+  },
+  {
+    "id": "lib-13",
+    "name": "Highlight",
+    "category": "Formatação",
+    "summary": "Regra visual condicional aplicada sem script.",
+    "usage": "Condition: <qry.\"Atrasado\"> = 1",
+    "details": "Ajusta fonte e fundo conforme regra de negócio.",
+    "tags": ["highlight", "condicional", "estilo"]
+  },
+  {
+    "id": "lib-14",
+    "name": "OnStartReport",
+    "category": "Script",
+    "summary": "Evento executado antes da impressão começar.",
+    "usage": "Qtde := 0;",
+    "details": "Use para inicializar variáveis e preparar estado.",
+    "tags": ["script", "evento", "variavel"]
+  },
+  {
+    "id": "lib-15",
+    "name": "OnBeforePrint",
+    "category": "Script",
+    "summary": "Evento disparado antes do objeto ou banda imprimir.",
+    "usage": "MemoStatus.Visible := <qry.\"Flag\"> = 1;",
+    "details": "Ideal para ajustes dinâmicos linha a linha.",
+    "tags": ["script", "evento", "condicional"]
+  },
+  {
+    "id": "lib-16",
+    "name": "Variáveis de relatório",
+    "category": "Script",
+    "summary": "Armazenam valores temporários para cálculos e contadores.",
+    "usage": "var TotalPeso: Double;",
+    "details": "Controle reset por relatório ou por grupo para evitar duplicidades.",
+    "tags": ["variavel", "script", "calculo"]
+  },
+  {
+    "id": "lib-17",
+    "name": "Engine.NewPage",
+    "category": "Script",
+    "summary": "Força nova página durante a impressão.",
+    "usage": "Engine.NewPage;",
+    "details": "Use com critério para não quebrar leitura de dados relacionados.",
+    "tags": ["pagina", "script", "quebra"]
+  },
+  {
+    "id": "lib-18",
+    "name": "CrossTab",
+    "category": "Componentes",
+    "summary": "Monta tabela cruzada de forma dinâmica.",
+    "usage": "Configure row, column e data cells no wizard.",
+    "details": "Muito útil para resumo mensal por vendedor, produto ou região.",
+    "tags": ["crosstab", "analise", "componente"]
+  },
+  {
+    "id": "lib-19",
+    "name": "SubReport",
+    "category": "Estrutura",
+    "summary": "Permite carregar outro relatório dentro do principal.",
+    "usage": "Subreport1.ReportPage := PageSubItens;",
+    "details": "Organiza layouts complexos em módulos menores.",
+    "tags": ["subreport", "estrutura", "modular"]
+  },
+  {
+    "id": "lib-20",
+    "name": "Child Band",
+    "category": "Bandas",
+    "summary": "Banda auxiliar vinculada a outra banda principal.",
+    "usage": "Child1.Parent := MasterData1;",
+    "details": "Use para observações extras ligadas à linha atual.",
+    "tags": ["child band", "banda", "detalhe"]
+  },
+  {
+    "id": "lib-21",
+    "name": "DoublePass",
+    "category": "Performance",
+    "summary": "Executa relatório em duas passagens para totalizações avançadas.",
+    "usage": "Report.EngineOptions.DoublePass := True;",
+    "details": "Necessário em cenários de referência a total final no início do relatório.",
+    "tags": ["performance", "doublepass", "total"]
+  },
+  {
+    "id": "lib-22",
+    "name": "PrepareReport",
+    "category": "Performance",
+    "summary": "Pré-processa o relatório antes de exibir ou exportar.",
+    "usage": "Report.PrepareReport(True);",
+    "details": "Ajuda em cenários de exportação em lote e monitoramento de erros.",
+    "tags": ["performance", "prepare", "exportacao"]
+  },
+  {
+    "id": "lib-23",
+    "name": "Tag de objeto",
+    "category": "Boas práticas",
+    "summary": "Campo livre para armazenar identificador útil para script.",
+    "usage": "Memo1.TagStr := 'status_vencido';",
+    "details": "Facilita localizar e tratar objetos por regra.",
+    "tags": ["tag", "script", "organizacao"]
+  },
+  {
+    "id": "lib-24",
+    "name": "Reuso de estilos",
+    "category": "Boas práticas",
+    "summary": "Padroniza fontes, cores e bordas para consistência visual.",
+    "usage": "Crie padrões de fonte e reaplique nos componentes.",
+    "details": "Reduz retrabalho em manutenção e melhora legibilidade.",
+    "tags": ["estilo", "padrao", "manutencao"]
+  }
+]

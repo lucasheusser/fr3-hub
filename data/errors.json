@@ -1,0 +1,92 @@
+﻿[
+  {
+    "id": "err-1",
+    "message": "Unknown identifier 'X'",
+    "cause": "Campo, variável ou componente foi renomeado e a expressão/script ainda aponta para nome antigo.",
+    "fix": "Revisar nomes no DataTree, atualizar expressão e validar o escopo da variável.",
+    "tip": "Padronize prefixos de componentes para reduzir erro de digitação.",
+    "severity": "alta",
+    "tags": ["script", "expressao", "identificador"]
+  },
+  {
+    "id": "err-2",
+    "message": "Dataset not found",
+    "cause": "Fonte de dados não está vinculada ao relatório ou alias foi alterado no projeto.",
+    "fix": "Confirme o alias no DataSet e reconfigure a conexão no designer.",
+    "tip": "Evite trocar alias sem revisar expressões existentes.",
+    "severity": "alta",
+    "tags": ["dataset", "conexao", "dados"]
+  },
+  {
+    "id": "err-3",
+    "message": "Could not convert variant of type...",
+    "cause": "Tentativa de somar ou formatar campo texto como número sem conversão.",
+    "fix": "Converta explicitamente com StrToFloat/Val ou ajuste tipo no dataset.",
+    "tip": "Valide tipo do campo antes de aplicar FormatFloat.",
+    "severity": "media",
+    "tags": ["tipagem", "sum", "formatacao"]
+  },
+  {
+    "id": "err-4",
+    "message": "Division by zero",
+    "cause": "Expressão de cálculo percentual não trata denominador zerado.",
+    "fix": "Use IIF para validar divisor e retornar 0 quando necessário.",
+    "tip": "Regra segura: todo divisor deve ser protegido.",
+    "severity": "media",
+    "tags": ["expressao", "iif", "calculo"]
+  },
+  {
+    "id": "err-5",
+    "message": "Band has no data",
+    "cause": "MasterData ligada a dataset vazio ou filtro restringiu todos os registros.",
+    "fix": "Teste consulta SQL/Query e valide parâmetros antes de imprimir.",
+    "tip": "Adicione mensagem 'sem dados' em caso de retorno vazio.",
+    "severity": "media",
+    "tags": ["masterdata", "dataset", "filtro"]
+  },
+  {
+    "id": "err-6",
+    "message": "Stack overflow em script",
+    "cause": "Evento chama rotina que dispara o mesmo evento em loop.",
+    "fix": "Quebre recursão com condição de saída e evite alterar propriedades que reexecutam evento.",
+    "tip": "Teste scripts complexos em partes menores.",
+    "severity": "alta",
+    "tags": ["script", "evento", "loop"]
+  },
+  {
+    "id": "err-7",
+    "message": "Quebra de grupo incorreta",
+    "cause": "Campo de agrupamento varia por espaços, caixa ou valor nulo.",
+    "fix": "Normalize com UpperCase/Trim e trate nulos antes de agrupar.",
+    "tip": "Agrupe por ID e use descrição apenas para exibição.",
+    "severity": "media",
+    "tags": ["group header", "agrupamento", "dados"]
+  },
+  {
+    "id": "err-8",
+    "message": "Imagem não aparece",
+    "cause": "Caminho inválido, campo blob vazio ou propriedade Stretch desajustada.",
+    "fix": "Confirme origem da imagem e ajuste DrawMode/Stretch mantendo proporção.",
+    "tip": "Logotipo fixo funciona melhor com imagem embarcada.",
+    "severity": "baixa",
+    "tags": ["imagem", "picture", "layout"]
+  },
+  {
+    "id": "err-9",
+    "message": "Total duplicado",
+    "cause": "SUM calculado em banda repetida ou acumulador sem reset por grupo.",
+    "fix": "Reposicione expressão no GroupFooter/Summary e reinicie variável no ponto certo.",
+    "tip": "Separe total por grupo e total geral em bandas diferentes.",
+    "severity": "media",
+    "tags": ["sum", "group footer", "variavel"]
+  },
+  {
+    "id": "err-10",
+    "message": "Layout desalinhado em impressão",
+    "cause": "Objetos fora da grade e tamanhos com decimal causam variação em impressoras.",
+    "fix": "Ative snap na grade e padronize medidas em blocos críticos.",
+    "tip": "Revise com zoom alto para corrigir micro desalinhamentos.",
+    "severity": "baixa",
+    "tags": ["layout", "impressao", "boas praticas"]
+  }
+]

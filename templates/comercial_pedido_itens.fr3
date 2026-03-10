@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report>
+  <Meta>
+    <Title>Comercial - Pedido com Itens</Title>
+    <Author>FR3 Hub</Author>
+  </Meta>
+  <Notes>
+    Exemplo didático para estudo:
+    - MasterData para pedido
+    - SubReport para itens
+    - Totalização por pedido
+  </Notes>
+</Report>

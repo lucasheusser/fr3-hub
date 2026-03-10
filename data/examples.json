@@ -1,0 +1,92 @@
+﻿[
+  {
+    "id": "ex-1",
+    "title": "Total por grupo (GroupFooter)",
+    "context": "Somar valor de vendas por cliente sem misturar com total geral.",
+    "explanation": "A função SUM limitada à banda MasterData do grupo evita totalização incorreta.",
+    "snippet": "[SUM(<qryVendas.\"Valor\">, MasterData1)]",
+    "tags": ["sum", "group footer", "totalizacao"],
+    "level": "expressao"
+  },
+  {
+    "id": "ex-2",
+    "title": "Quebra por grupo com cabeçalho",
+    "context": "Separar blocos por cidade no relatório de pedidos.",
+    "explanation": "Defina o GroupHeader com condição no campo de agrupamento e exiba título do bloco.",
+    "snippet": "GroupHeader1.Condition := '<qryPedidos.\"Cidade\">';",
+    "tags": ["group header", "agrupamento", "estrutura"],
+    "level": "layout"
+  },
+  {
+    "id": "ex-3",
+    "title": "Linha zebra no MasterData",
+    "context": "Melhorar legibilidade em listas extensas.",
+    "explanation": "Aplicar expressão condicional em Fill permite alternar cores sem script pesado.",
+    "snippet": "IIF(<Line> mod 2 = 0, clWhite, $00F0F7FF)",
+    "tags": ["zebra", "masterdata", "highlight"],
+    "level": "visual"
+  },
+  {
+    "id": "ex-4",
+    "title": "Exibição condicional de campo",
+    "context": "Mostrar observação apenas quando houver conteúdo.",
+    "explanation": "Use Visible com IIF para ocultar campos vazios e limpar o layout.",
+    "snippet": "MemoObs.Visible := <qry.\"Observacao\"> <> '';",
+    "tags": ["condicional", "memo", "layout"],
+    "level": "script"
+  },
+  {
+    "id": "ex-5",
+    "title": "Acumulador em script",
+    "context": "Contar registros com status específico durante a impressão.",
+    "explanation": "Inicialize no OnStartReport e incremente no OnBeforePrint da banda.",
+    "snippet": "var QtdeAtrasado: Integer;\n\nprocedure ReportOnStartReport(Sender: TfrxComponent);\nbegin\n  QtdeAtrasado := 0;\nend;\n\nprocedure MasterData1OnBeforePrint(Sender: TfrxComponent);\nbegin\n  if <qry.\"Status\"> = 'ATRASADO' then\n    QtdeAtrasado := QtdeAtrasado + 1;\nend;",
+    "tags": ["script", "variavel", "totalizacao"],
+    "level": "script"
+  },
+  {
+    "id": "ex-6",
+    "title": "Formatação de moeda",
+    "context": "Padronizar valores financeiros no relatório.",
+    "explanation": "FormatFloat permite customização do padrão de casas e separadores.",
+    "snippet": "[FormatFloat('#,##0.00', <qryFinanceiro.\"ValorLiquido\">)]",
+    "tags": ["formatacao", "financeiro", "expressao"],
+    "level": "expressao"
+  },
+  {
+    "id": "ex-7",
+    "title": "Destaque de campo vencido",
+    "context": "Marcar títulos em atraso com cor de alerta.",
+    "explanation": "Aplique regra de highlight com comparação da data de vencimento.",
+    "snippet": "<qry.\"DataVenc\"> < Date and <qry.\"Pago\"> = 0",
+    "tags": ["highlight", "condicional", "status"],
+    "level": "regra"
+  },
+  {
+    "id": "ex-8",
+    "title": "Sub-relatório de itens",
+    "context": "Exibir itens detalhados dentro de cada pedido.",
+    "explanation": "Use sub-relatório vinculado ao ID do pedido para manter layout principal limpo.",
+    "snippet": "SubreportItens.SetParameterValue('ID_PEDIDO', <qryPedido.\"ID\">);",
+    "tags": ["subreport", "detalhe", "pedido"],
+    "level": "estrutura"
+  },
+  {
+    "id": "ex-9",
+    "title": "Total geral na Summary",
+    "context": "Apresentar fechamento ao final do relatório.",
+    "explanation": "A banda Summary reúne total final sem interferir em grupos intermediários.",
+    "snippet": "[SUM(<qry.\"Valor\">, MasterData1, 2)]",
+    "tags": ["summary", "sum", "fechamento"],
+    "level": "expressao"
+  },
+  {
+    "id": "ex-10",
+    "title": "Quebra de página por grupo",
+    "context": "Iniciar cada cliente em nova página.",
+    "explanation": "Ative StartNewPage no GroupHeader quando o formato exige separação física.",
+    "snippet": "GroupHeaderCliente.StartNewPage := True;",
+    "tags": ["pagina", "group header", "layout"],
+    "level": "layout"
+  }
+]

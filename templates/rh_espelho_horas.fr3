@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report>
+  <Meta>
+    <Title>RH - Espelho de Horas</Title>
+    <Author>FR3 Hub</Author>
+  </Meta>
+  <Notes>
+    Exemplo didático para estudo:
+    - Totais por colaborador
+    - Regras de exibição condicional
+    - Fórmulas de horas extras
+  </Notes>
+</Report>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report>
+  <Meta>
+    <Title>Estoque - Curva ABC</Title>
+    <Author>FR3 Hub</Author>
+  </Meta>
+  <Notes>
+    Exemplo didático para estudo:
+    - Agrupamento por categoria
+    - Script para cálculo de faixa
+    - Highlight por criticidade
+  </Notes>
+</Report>

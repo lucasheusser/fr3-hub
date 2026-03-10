@@ -1,0 +1,10 @@
+﻿{
+  "important": {
+    "title": "Valide expressões em campos isolados antes de aplicar no relatório inteiro",
+    "text": "Isso reduz tempo de depuração e evita efeito cascata em bandas que já dependem de totalizadores."
+  },
+  "warning": {
+    "title": "Variável não inicializada em script de totalização",
+    "text": "Sem reset em OnStartReport, o valor acumula entre execuções e pode gerar resultados inconsistentes."
+  }
+}

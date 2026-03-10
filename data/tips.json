@@ -1,0 +1,72 @@
+﻿[
+  {
+    "id": "tip-1",
+    "type": "atalho",
+    "title": "Nomeie componentes com prefixo",
+    "text": "Use padrões como mem_, grp_, sum_ para localizar objetos no script com rapidez.",
+    "tags": ["componentes", "script", "manutencao"]
+  },
+  {
+    "id": "tip-2",
+    "type": "cuidado",
+    "title": "Sempre resetar variáveis no início",
+    "text": "No evento OnStartReport, reinicie acumuladores para evitar valores herdados de impressão anterior.",
+    "tags": ["variavel", "script", "totalizacao"]
+  },
+  {
+    "id": "tip-3",
+    "type": "truque",
+    "title": "Use Highlight para status críticos",
+    "text": "Regras de highlight economizam script e deixam alertas de atraso, inadimplência ou falta de estoque mais claros.",
+    "tags": ["highlight", "formatacao", "status"]
+  },
+  {
+    "id": "tip-4",
+    "type": "pratica",
+    "title": "Agrupe por chave estável",
+    "text": "Em GroupHeader, prefira código/ID em vez de descrição livre para evitar quebra indevida de grupo.",
+    "tags": ["group header", "agrupamento", "dados"]
+  },
+  {
+    "id": "tip-5",
+    "type": "atalho",
+    "title": "Teste expressão no Memo antes de aplicar",
+    "text": "Valide em um campo isolado para confirmar sintaxe e resultado, depois replique no restante do layout.",
+    "tags": ["memo", "expressao", "debug"]
+  },
+  {
+    "id": "tip-6",
+    "type": "cuidado",
+    "title": "Evite script para tudo",
+    "text": "Muitas regras podem ser resolvidas com expressão nativa, facilitando manutenção e reduzindo risco.",
+    "tags": ["script", "expressao", "boas praticas"]
+  },
+  {
+    "id": "tip-7",
+    "type": "truque",
+    "title": "Zebra em tabelas longas",
+    "text": "Alternância de cor por linha melhora leitura de relatórios com alto volume de registros.",
+    "tags": ["zebra", "masterdata", "visual"]
+  },
+  {
+    "id": "tip-8",
+    "type": "pratica",
+    "title": "Documente blocos críticos",
+    "text": "Inclua comentários curtos em scripts de cálculo para facilitar suporte futuro.",
+    "tags": ["script", "documentacao", "suporte"]
+  },
+  {
+    "id": "tip-9",
+    "type": "atalho",
+    "title": "Filtre no dataset, não na banda",
+    "text": "Quando possível, entregue dados já filtrados pela consulta para reduzir carga de renderização.",
+    "tags": ["performance", "dataset", "consulta"]
+  },
+  {
+    "id": "tip-10",
+    "type": "cuidado",
+    "title": "Quebra de página involuntária",
+    "text": "Revise propriedades de KeepTogether e StartNewPage em GroupHeader e MasterData.",
+    "tags": ["pagina", "group header", "layout"]
+  }
+]

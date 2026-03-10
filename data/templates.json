@@ -1,0 +1,47 @@
+﻿[
+  {
+    "id": "tpl-1",
+    "name": "Financeiro - Faturas em Atraso",
+    "domain": "Financeiro",
+    "description": "Modelo com destaque condicional para títulos vencidos e totalização por cliente.",
+    "file": "templates/financeiro_faturas_atraso.fr3",
+    "level": "intermediario",
+    "tags": ["highlight", "group header", "sum"]
+  },
+  {
+    "id": "tpl-2",
+    "name": "Comercial - Pedido com Itens",
+    "domain": "Comercial",
+    "description": "Exemplo de pedido mestre-detalhe com sub-relatório de itens por documento.",
+    "file": "templates/comercial_pedido_itens.fr3",
+    "level": "intermediario",
+    "tags": ["masterdata", "subreport", "layout"]
+  },
+  {
+    "id": "tpl-3",
+    "name": "Estoque - Curva ABC",
+    "domain": "Estoque",
+    "description": "Relatório com agrupamento por categoria e marcação visual por faixa de giro.",
+    "file": "templates/estoque_curva_abc.fr3",
+    "level": "avancado",
+    "tags": ["group header", "script", "highlight"]
+  },
+  {
+    "id": "tpl-4",
+    "name": "RH - Espelho de Horas",
+    "domain": "Recursos Humanos",
+    "description": "Layout com total de horas extras, faltas e observações condicionais.",
+    "file": "templates/rh_espelho_horas.fr3",
+    "level": "intermediario",
+    "tags": ["sum", "expressao", "memo"]
+  },
+  {
+    "id": "tpl-5",
+    "name": "Fiscal - Resumo de Impostos",
+    "domain": "Fiscal",
+    "description": "Template para consolidar base, alíquota e valor por tributo em banda de resumo.",
+    "file": "templates/fiscal_resumo_impostos.fr3",
+    "level": "avancado",
+    "tags": ["summary", "formatacao", "boas praticas"]
+  }
+]

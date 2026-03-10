@@ -1,0 +1,113 @@
+﻿{
+  "symptoms": [
+    {
+      "id": "dados-zerados",
+      "label": "Total zerado ou incoerente"
+    },
+    {
+      "id": "erro-script",
+      "label": "Erro de script ou expressão"
+    },
+    {
+      "id": "quebra-layout",
+      "label": "Quebra de página/layout"
+    },
+    {
+      "id": "sem-dados",
+      "label": "Relatório sem dados"
+    },
+    {
+      "id": "lento",
+      "label": "Geração lenta"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "agrupamento",
+      "label": "Agrupamento e totalização"
+    },
+    {
+      "id": "script",
+      "label": "Script e eventos"
+    },
+    {
+      "id": "dataset",
+      "label": "Dataset e consulta"
+    },
+    {
+      "id": "renderizacao",
+      "label": "Layout e renderização"
+    },
+    {
+      "id": "geral",
+      "label": "Geral"
+    }
+  ],
+  "rules": [
+    {
+      "id": "diag-1",
+      "symptom": "dados-zerados",
+      "context": "agrupamento",
+      "title": "Subtotal ou total está errado",
+      "description": "Normalmente ocorre por banda incorreta no SUM ou variável sem reset.",
+      "errorRefs": ["err-9", "err-7"],
+      "steps": [
+        "Confirme se SUM está em GroupFooter para subtotal e em Summary para total geral.",
+        "Verifique se variáveis acumuladoras são resetadas em OnStartReport ou OnBeforePrint do grupo.",
+        "Valide o campo de agrupamento com Trim/UpperCase quando houver dados inconsistentes."
+      ]
+    },
+    {
+      "id": "diag-2",
+      "symptom": "erro-script",
+      "context": "script",
+      "title": "Falha em expressão ou evento",
+      "description": "Quando o script referencia nomes incorretos, tipos incompatíveis ou loop recursivo.",
+      "errorRefs": ["err-1", "err-3", "err-6"],
+      "steps": [
+        "Compare nomes de componentes com o DataTree atual.",
+        "Converta tipos explicitamente antes de calcular.",
+        "Evite alterar propriedades que disparam novamente o mesmo evento."
+      ]
+    },
+    {
+      "id": "diag-3",
+      "symptom": "sem-dados",
+      "context": "dataset",
+      "title": "Relatório imprime vazio",
+      "description": "Geralmente o dataset está sem retorno ou não vinculado à banda certa.",
+      "errorRefs": ["err-2", "err-5"],
+      "steps": [
+        "Teste a consulta com os mesmos parâmetros usados no relatório.",
+        "Confirme o alias do dataset no designer.",
+        "Valide se a MasterData está ligada ao dataset correto."
+      ]
+    },
+    {
+      "id": "diag-4",
+      "symptom": "quebra-layout",
+      "context": "renderizacao",
+      "title": "Layout quebrando na impressão",
+      "description": "Pode ocorrer por tamanhos não padronizados ou propriedades de quebra de página.",
+      "errorRefs": ["err-10"],
+      "steps": [
+        "Revise KeepTogether e StartNewPage nas bandas de grupo.",
+        "Use grade e snap para alinhar objetos críticos.",
+        "Teste em PDF antes de enviar para impressoras diferentes."
+      ]
+    },
+    {
+      "id": "diag-5",
+      "symptom": "lento",
+      "context": "dataset",
+      "title": "Relatório pesado para gerar",
+      "description": "Combinação de dataset grande com regras complexas durante impressão.",
+      "errorRefs": [],
+      "steps": [
+        "Filtre dados na consulta em vez de processar em script no layout.",
+        "Remova objetos ocultos desnecessários e regras duplicadas.",
+        "Use DoublePass apenas quando realmente necessário."
+      ]
+    }
+  ]
+}

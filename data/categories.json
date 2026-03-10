@@ -1,0 +1,93 @@
+﻿[
+  {
+    "id": "componentes-principais",
+    "icon": "fa-cubes",
+    "title": "Componentes principais do FR3",
+    "description": "Memo, MasterData, GroupHeader, GroupFooter, Picture, Shape e demais elementos base do layout.",
+    "tags": ["componentes", "memo", "masterdata"]
+  },
+  {
+    "id": "bandas",
+    "icon": "fa-layer-group",
+    "title": "Bandas e suas funções",
+    "description": "Entenda a ordem de impressão: ReportTitle, PageHeader, MasterData, Footer, Summary e bandas de grupo.",
+    "tags": ["bandas", "group header", "masterdata"]
+  },
+  {
+    "id": "variaveis",
+    "icon": "fa-square-root-variable",
+    "title": "Variáveis",
+    "description": "Criação, inicialização e uso em scripts para controlar estado, totalizadores e regras de negócio.",
+    "tags": ["variavel", "script", "total"]
+  },
+  {
+    "id": "expressoes",
+    "icon": "fa-calculator",
+    "title": "Expressões",
+    "description": "Expressões com IIF, SUM, ROUND, DateToStr e concatenação para tornar o relatório inteligente.",
+    "tags": ["expressao", "sum", "iif"]
+  },
+  {
+    "id": "scripts",
+    "icon": "fa-code",
+    "title": "Scripts",
+    "description": "Eventos como OnStartReport e OnBeforePrint para automatizar validações e cálculos.",
+    "tags": ["script", "evento", "pascal"]
+  },
+  {
+    "id": "formatacao-condicional",
+    "icon": "fa-fill-drip",
+    "title": "Formatação condicional",
+    "description": "Destaque por cor, fonte e visibilidade para alertas de negócio e leitura rápida.",
+    "tags": ["highlight", "condicional", "estilo"]
+  },
+  {
+    "id": "subrelatorios",
+    "icon": "fa-diagram-project",
+    "title": "Sub-relatórios",
+    "description": "Quebre layouts complexos em blocos reutilizáveis e organizados por responsabilidade.",
+    "tags": ["subreport", "modular", "reuso"]
+  },
+  {
+    "id": "imagens-linhas-formas",
+    "icon": "fa-draw-polygon",
+    "title": "Imagens, linhas e formas",
+    "description": "Elementos visuais para assinatura, logos, separadores e destaque de seções.",
+    "tags": ["imagem", "linha", "shape"]
+  },
+  {
+    "id": "graficos",
+    "icon": "fa-chart-column",
+    "title": "Gráficos",
+    "description": "Comparativos visuais de vendas, metas e indicadores com leitura executiva.",
+    "tags": ["grafico", "indicador", "dashboard"]
+  },
+  {
+    "id": "funcoes-uteis",
+    "icon": "fa-wand-magic-sparkles",
+    "title": "Funções úteis",
+    "description": "Coleção de funções e atalhos para cálculos, formatações e textos dinâmicos.",
+    "tags": ["funcoes", "sum", "count"]
+  },
+  {
+    "id": "performance",
+    "icon": "fa-gauge-high",
+    "title": "Dicas de performance",
+    "description": "Reduza tempo de geração com datasets enxutos, bandas corretas e scripts otimizados.",
+    "tags": ["performance", "otimizacao", "consulta"]
+  },
+  {
+    "id": "erros",
+    "icon": "fa-triangle-exclamation",
+    "title": "Erros comuns e soluções",
+    "description": "Mensagens recorrentes, causas típicas e passos rápidos de correção.",
+    "tags": ["erro", "debug", "solucao"]
+  },
+  {
+    "id": "boas-praticas",
+    "icon": "fa-circle-check",
+    "title": "Boas práticas",
+    "description": "Padronização de nomes, layout limpo, documentação e previsibilidade em manutenção.",
+    "tags": ["boas praticas", "padrao", "manutencao"]
+  }
+]

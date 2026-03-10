@@ -1,0 +1,62 @@
+﻿[
+  {
+    "id": "gl-1",
+    "term": "Banda",
+    "meaning": "Área de impressão com função específica (cabeçalho, detalhe, rodapé).",
+    "tags": ["banda", "layout"]
+  },
+  {
+    "id": "gl-2",
+    "term": "MasterData",
+    "meaning": "Banda que repete conforme o dataset vinculado.",
+    "tags": ["masterdata", "dados"]
+  },
+  {
+    "id": "gl-3",
+    "term": "GroupHeader",
+    "meaning": "Inicia um bloco sempre que muda o valor de agrupamento.",
+    "tags": ["group header", "agrupamento"]
+  },
+  {
+    "id": "gl-4",
+    "term": "Summary",
+    "meaning": "Banda final para totais consolidados e fechamento.",
+    "tags": ["summary", "total"]
+  },
+  {
+    "id": "gl-5",
+    "term": "Memo",
+    "meaning": "Componente de texto que pode exibir conteúdo fixo ou expressão.",
+    "tags": ["memo", "componente"]
+  },
+  {
+    "id": "gl-6",
+    "term": "Highlight",
+    "meaning": "Recurso de formatação condicional por regra.",
+    "tags": ["highlight", "condicional"]
+  },
+  {
+    "id": "gl-7",
+    "term": "Expressão",
+    "meaning": "Fórmula entre colchetes usada para cálculo ou exibição dinâmica.",
+    "tags": ["expressao", "formula"]
+  },
+  {
+    "id": "gl-8",
+    "term": "Script",
+    "meaning": "Código para eventos do relatório, baseado em Pascal Script.",
+    "tags": ["script", "evento"]
+  },
+  {
+    "id": "gl-9",
+    "term": "SubReport",
+    "meaning": "Relatório incorporado dentro de outro relatório.",
+    "tags": ["subreport", "estrutura"]
+  },
+  {
+    "id": "gl-10",
+    "term": "DoublePass",
+    "meaning": "Processamento em duas passagens para cálculos dependentes do total final.",
+    "tags": ["doublepass", "performance"]
+  }
+]

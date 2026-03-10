@@ -1,0 +1,26 @@
+﻿[
+  {
+    "id": "com-1",
+    "author": "Equipe Financeiro",
+    "category": "Truque útil",
+    "title": "Use um memo auxiliar para depuração",
+    "text": "Criamos um memo temporário para imprimir campos técnicos durante testes e removemos antes da entrega final. Isso acelerou muito o suporte.",
+    "snippet": "MemoDebug.Text := '[<qry.\"ID\"> + '' | '' + <qry.\"Status\">]';"
+  },
+  {
+    "id": "com-2",
+    "author": "Time Comercial",
+    "category": "Boa prática",
+    "title": "Prefixo padrão para todos os objetos",
+    "text": "Padronizamos prefixos por tipo (mem_, img_, shp_, grp_) e reduzimos erros de manutenção quando o relatório evolui.",
+    "snippet": "memCliente, grpCidade, sumTotal"
+  },
+  {
+    "id": "com-3",
+    "author": "Suporte de Implantação",
+    "category": "Cuidado",
+    "title": "Evite agrupar por campos de texto livres",
+    "text": "Ao agrupar por descrição, tivemos quebras inesperadas por espaço e caixa. Mudamos para chave ID e resolvemos.",
+    "snippet": "GroupHeader1.Condition := '<qry.\"ID_CLIENTE\">';"
+  }
+]

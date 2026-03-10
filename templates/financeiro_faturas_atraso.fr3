@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report>
+  <Meta>
+    <Title>Financeiro - Faturas em Atraso</Title>
+    <Author>FR3 Hub</Author>
+  </Meta>
+  <Notes>
+    Exemplo didático para estudo:
+    - GroupHeader por cliente
+    - Highlight para vencido
+    - SUM no GroupFooter
+  </Notes>
+</Report>

@@ -1,0 +1,89 @@
+﻿[
+  {
+    "id": "track-iniciante",
+    "title": "Trilha Iniciante",
+    "description": "Para quem está montando os primeiros relatórios no FR3.",
+    "icon": "fa-seedling",
+    "steps": [
+      {
+        "id": "t1-s1",
+        "title": "Entender bandas principais",
+        "description": "Domine MasterData, Header, Footer e Summary.",
+        "target": "#categorias",
+        "minutes": 20
+      },
+      {
+        "id": "t1-s2",
+        "title": "Praticar expressões base",
+        "description": "Use IIF, SUM e FormatFloat em cenários simples.",
+        "target": "#exemplos",
+        "minutes": 25
+      },
+      {
+        "id": "t1-s3",
+        "title": "Resolver 3 erros comuns",
+        "description": "Treine leitura de causa e correção em FAQ.",
+        "target": "#erros",
+        "minutes": 15
+      }
+    ]
+  },
+  {
+    "id": "track-intermediario",
+    "title": "Trilha Intermediária",
+    "description": "Para ganhar produtividade em manutenção e performance.",
+    "icon": "fa-gauge-high",
+    "steps": [
+      {
+        "id": "t2-s1",
+        "title": "Aplicar formatação condicional",
+        "description": "Crie alertas visuais para status e vencimentos.",
+        "target": "#dicas",
+        "minutes": 20
+      },
+      {
+        "id": "t2-s2",
+        "title": "Revisar biblioteca de funções",
+        "description": "Mapeie funções mais úteis por categoria.",
+        "target": "#biblioteca",
+        "minutes": 30
+      },
+      {
+        "id": "t2-s3",
+        "title": "Estudar templates prontos",
+        "description": "Baixe modelos e adapte para seu cenário.",
+        "target": "#templates",
+        "minutes": 20
+      }
+    ]
+  },
+  {
+    "id": "track-manutencao",
+    "title": "Trilha Manutenção",
+    "description": "Foco em estabilidade, suporte e evolução contínua.",
+    "icon": "fa-screwdriver-wrench",
+    "steps": [
+      {
+        "id": "t3-s1",
+        "title": "Padronizar nomenclaturas",
+        "description": "Defina prefixos e convenções para componentes.",
+        "target": "#dicas",
+        "minutes": 15
+      },
+      {
+        "id": "t3-s2",
+        "title": "Criar checklist de diagnóstico",
+        "description": "Use o assistente para validar hipótese de erro.",
+        "target": "#diagnostico",
+        "minutes": 20
+      },
+      {
+        "id": "t3-s3",
+        "title": "Registrar melhorias no changelog",
+        "description": "Mantenha histórico de mudanças e aprendizado.",
+        "target": "#changelog",
+        "minutes": 10
+      }
+    ]
+  }
+]
